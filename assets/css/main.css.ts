@@ -9,7 +9,9 @@ export const styles = StyleSheet.create({
     },
     themeText: {
         color: 'red',
-        fontSize: 24,
-        marginTop: 50,
+        fontSize: 18,
     },
+    links:{
+        
+    }
 });
